@@ -17,7 +17,14 @@
 	"bugs": {
 		"url": "https://github.com/LynxExt/react-confetti/issues"
 	},
-	"keywords": ["react", "confetti", "canvas", "celebration", "animation", "particle"],
+	"keywords": [
+		"react",
+		"confetti",
+		"canvas",
+		"celebration",
+		"animation",
+		"particle"
+	],
 	"main": "./dist/index.cjs",
 	"module": "./dist/index.js",
 	"types": "./dist/index.d.ts",
