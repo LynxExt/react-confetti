@@ -17,7 +17,14 @@
 	"bugs": {
 		"url": "https://github.com/LynxExt/react-confetti/issues"
 	},
-	"keywords": ["react", "confetti", "canvas", "celebration", "animation", "particle"],
+	"keywords": [
+		"react",
+		"confetti",
+		"canvas",
+		"celebration",
+		"animation",
+		"particle"
+	],
 	"main": "./dist/index.cjs",
 	"module": "./dist/index.js",
 	"types": "./dist/index.d.ts",
@@ -52,7 +59,7 @@
 		"changeset": "changeset",
 		"changeset:version": "changeset version",
 		"changeset:publish": "changeset publish",
-		"release:check": "bun run typecheck && bun run knip && bun run build && bun run publint && bun run attw && bun run size",
+		"release:check": "bun run typecheck && bun test && bun run knip && bun run build && bun run publint && bun run attw && bun run size",
 		"prepublishOnly": "bun run release:check",
 		"publint": "publint",
 		"attw": "attw --pack .",

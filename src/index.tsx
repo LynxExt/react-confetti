@@ -44,8 +44,8 @@ function Confetti({ className, style, ...rest }: ConfettiProps) {
 		} = (isFallMode ? FALL_MODE_OVERRIDES : rest) as BoomProps;
 		const { fadeOutHeight = 0.8 } = (isFallMode ? rest : {}) as FallProps;
 
-		const canvasWidth = innerWidth;
-		const canvasHeight = innerHeight;
+		const canvasWidth = canvas.clientWidth;
+		const canvasHeight = canvas.clientHeight;
 		canvas.width = canvasWidth;
 		canvas.height = canvasHeight;
 

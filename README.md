@@ -50,7 +50,7 @@ function App() {
 }
 ```
 
-That's it. The component renders a full-viewport absolutely-positioned canvas (with `pointer-events: none`), fires one burst, and tears itself down when all particles fade.
+That's it. The component renders an absolutely positioned canvas that fills its containing block (with `pointer-events: none`), fires one burst, and tears itself down when all particles fade.
 
 ## 🎨 Two modes
 
