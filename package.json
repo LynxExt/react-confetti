@@ -59,7 +59,7 @@
 		"changeset": "changeset",
 		"changeset:version": "changeset version",
 		"changeset:publish": "changeset publish",
-		"release:check": "bun run typecheck && bun run knip && bun run build && bun run publint && bun run attw && bun run size",
+		"release:check": "bun run typecheck && bun test && bun run knip && bun run build && bun run publint && bun run attw && bun run size",
 		"prepublishOnly": "bun run release:check",
 		"publint": "publint",
 		"attw": "attw --pack .",
